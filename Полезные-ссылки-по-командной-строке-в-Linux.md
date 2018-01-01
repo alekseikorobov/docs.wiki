@@ -3,3 +3,5 @@
 ### Поиск файлов с помощью find [link](https://www.opennet.ru/docs/RUS/linux_base/node149.html)
 ### 20 советов для линукс-гиков [link](https://habrahabr.ru/post/55121/)
 #### Vim (Русский) [link](https://ru.wikibooks.org/wiki/Vim)
+#### Краткая шпаргалка по tmux (менеджеру терминалов) [link](https://habrahabr.ru/post/126996/)
+### «примеры эффективного использования GNU утилит в Linux» [link](https://habrahabr.ru/post/29158/)
