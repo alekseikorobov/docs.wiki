@@ -5,3 +5,4 @@
 #### Vim (Русский) [link](https://ru.wikibooks.org/wiki/Vim)
 #### Краткая шпаргалка по tmux (менеджеру терминалов) [link](https://habrahabr.ru/post/126996/)
 ### «примеры эффективного использования GNU утилит в Linux» [link](https://habrahabr.ru/post/29158/)
+##### Двенадцать советов по повышению безопасности Linux [link](https://habrahabr.ru/company/ruvds/blog/343892/)
