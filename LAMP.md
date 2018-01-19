@@ -1,3 +1,4 @@
+Полезная статья, но не пользовался [link](https://www.digitalocean.com/community/tutorials/linux-apache-mysql-php-lamp-ubuntu-16-04-ru)
 ### Установки
 ```bash
 zypper install php7-gd php7-gettext php7-mbstring php7-mysql
